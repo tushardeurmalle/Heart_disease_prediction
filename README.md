@@ -202,11 +202,11 @@ heart-disease-prediction/
 - Improve model validation using larger and more diverse datasets.
 - Investigate model explainability using feature importance and SHAP.
 
-## 👨‍💻 Author
+## 👨‍💻 Tushar Deurmalle
 
 **Your Name**
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/tushardeurmalle
 
 ## 📜 Disclaimer
 

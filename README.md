@@ -158,13 +158,13 @@ The saved pipeline includes preprocessing steps and the trained classifier, allo
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/heart-disease-prediction.git
+git clone https://github.com/tushardeurmalle/heart_disease_prediction.git
 ```
 
 Navigate to the project directory:
 
 ```bash
-cd heart-disease-prediction
+cd heart_disease_prediction
 ```
 
 Install the required libraries:
@@ -182,7 +182,7 @@ jupyter notebook
 ## 📁 Project Structure
 
 ```text
-heart-disease-prediction/
+heart_disease_prediction/
 │
 ├── Heart_Disease_Prediction.ipynb
 │
